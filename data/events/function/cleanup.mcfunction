@@ -1,0 +1,3 @@
+### Cleanup function ###
+## Author: SystemFalse ##
+

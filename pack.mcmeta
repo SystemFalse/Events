@@ -1,0 +1,19 @@
+{
+    "pack": {
+        "pack_format": 81,
+        "description": [
+            {
+                "text": "Server events\n",
+                "color": "gold"
+            },
+            {
+                "text": "by SystemFalse",
+                "color": "dark_purple"
+            }
+        ],
+        "supported_formats": [
+            48,
+            81
+        ]
+    }
+}

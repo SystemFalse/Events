@@ -1,0 +1,3 @@
+### Startup function ###
+## Author: SystemFalse ##
+
